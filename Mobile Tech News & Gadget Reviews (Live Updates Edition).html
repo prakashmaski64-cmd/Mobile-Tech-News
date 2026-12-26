@@ -88,8 +88,8 @@ main{padding-top:20px;min-height:70vh}
 .card:hover{transform:translateY(-2px);box-shadow:0 14px 30px #07112b20}
 .pic{height:175px;margin:-14px -14px 12px;background:linear-gradient(145deg,#e8efff,#cbd8f7);overflow:hidden}
 .pic img{width:100%;height:100%;object-fit:cover;display:block}
-.product-photo{width:100%;height:100%;object-fit:cover}
-footer{color:var(--mute)}
+footer{color:var(--mute);text-align:center;border-top:1px solid var(--line);margin-top:28px;padding:18px 16px}
+footer .footer-copy{margin:0 0 4px;color:var(--ink);font-weight:600}
 input,select,textarea{min-height:44px}
 button{min-height:44px;padding:9px 14px;border-radius:10px}
 #bot{border-radius:999px;box-shadow:0 8px 25px #0005;padding:12px 18px}
@@ -134,7 +134,10 @@ button{min-height:44px;padding:9px 14px;border-radius:10px}
   </div>
   <div id="app"></div>
 </main>
-<footer><small>Demo site. All devices, prices and news are fictional sample content. Build <span id="footBuild">v2.4.0</span>.</small></footer>
+<footer>
+  <p class="footer-copy">© 2026 Mobile Tech News. All rights reserved.</p>
+  <small>Demo site. All devices, prices and news are fictional sample content. Build <span id="footBuild">v2.4.0</span>.</small>
+</footer>
 <div id="toasts" aria-live="polite"></div>
 <button id="bot">Ask the assistant</button>
 <div id="chat" class="card" hidden><div id="log" aria-live="polite"></div><form id="ask" class="row"><input id="q" aria-label="Your question" placeholder="Camera phone under $500"><button>Send</button></form></div>
@@ -149,21 +152,74 @@ P(3,'Vertex Play','Vertex','Smartphone',549,'2026-09-18',[7,9,10,7,8,8],'6.8" OL
 P(4,'Orbit Tab 11','Orbit','Tablet',449,'2026-08-05',[8,8,8,6,9,8],'11" LCD 120 Hz','O800','13 MP','8500 mAh','33 W','Long battery, good for notes','Basic camera','A dependable study and streaming tablet.'),
 P(5,'Nova Watch 2','Nova','Smartwatch',249,'2026-11-28',[9,8,8,0,7,7],'1.4" OLED','W3','None','3 days','Fast charging, 50% in 30 min','Accurate tracking, fast charging','Works best with Nova phones','GPS tracks matched our measured route closely.'),
 P(6,'Vertex Buds','Vertex','Earbuds',99,'2026-07-12',[8,0,8,0,8,9],'None','VB1','None','28 h with case','USB-C','Comfortable, good value','Modest noise cancelling','Clear calls indoors, some wind noise outdoors.'),
-P(7,'Volt 65 Charger','Volt','Accessory',39,'2026-06-20',[8,0,9,0,0,9],'None','GaN','None','None','65 W, two ports','Small and powerful','No cable included','Charged a phone and tablet together without overheating.')],
+P(7,'Volt 65 Charger','Volt','Accessory',39,'2026-06-20',[8,0,9,0,0,9],'None','GaN','None','None','65 W, two ports','Small and powerful','No cable included','Charged a phone and tablet together without overheating.'),
+P(8,'iPhone Duo','Apple','Smartphone',1499,'2026-12-20',[10,10,10,9,8,7],'7.9" Fold OLED 120 Hz + 6.3" Cover','A19 Pro','48+48+12 MP','4850 mAh','45 W MagSafe','Seamless dual-screen multitasking, premium hinge, top video','Expensive, heavier than slab phones','App continuity between cover and inner display felt effortless during testing.'),
+P(9,'iPhone 17 Pro','Apple','Smartphone',1099,'2026-12-12',[9,9,10,10,8,7],'6.3" Super Retina XDR 120 Hz','A19 Pro','48+48+48 MP','4200 mAh','45 W / 25 W MagSafe','Best-in-class video, titanium build, crisp 5x zoom','Slow wired charging vs rivals','Consistent color science across all three rear lenses.'),
+P(10,'Samsung Galaxy S26 Ultra','Samsung','Smartphone',1299,'2026-12-18',[9,10,10,10,9,7],'6.9" AMOLED 120 Hz','Snapdragon 8 Elite 2','200+50+50+12 MP','5200 mAh','45 W','Brilliant anti-reflective screen, S Pen, versatile zoom','Large footprint','Held up easily through a full day of camera and navigation use.'),
+P(11,'Samsung Galaxy Z Fold 7','Samsung','Smartphone',1799,'2026-11-22',[9,10,9,8,8,6],'8.0" Fold AMOLED + 6.5" Cover','Snapdragon 8 Elite 2','50+12+10 MP','4600 mAh','25 W','Thinnest Galaxy Fold yet, great desktop mode','Pricey, modest charging speed','Crease is far less noticeable in bright outdoor light.'),
+P(12,'Xiaomi 16 Ultra','Xiaomi','Smartphone',1099,'2026-12-10',[9,9,10,10,9,8],'6.73" LTPO AMOLED 120 Hz','Snapdragon 8 Elite 2','50+50+50+200 MP Leica','5600 mAh','90 W wired / 50 W wireless','Incredible Leica optics, massive battery, super-fast charging','HyperOS has occasional pre-installed apps','Low-light portrait detail rivaled dedicated cameras.'),
+P(13,'Xiaomi 16T Pro','Xiaomi','Smartphone',699,'2026-11-15',[8,9,9,8,9,9],'6.67" AMOLED 144 Hz','Dimensity 9400+','50+50+12 MP','5500 mAh','120 W','Blazing 120 W charging, flagship value','Average ultrawide at night','Went from 0 to 100% in under 24 minutes.'),
+P(14,'Google Pixel 10 Pro','Google','Smartphone',999,'2026-10-28',[9,9,8,10,8,8],'6.3" LTPO OLED 120 Hz','Tensor G5','50+48+48 MP','4900 mAh','37 W','Cleanest Android experience, 7 years of updates, sharp stills','Gaming thermals behind rivals','On-device AI editing worked quickly without cloud lag.'),
+P(15,'OnePlus 14','OnePlus','Smartphone',799,'2026-11-30',[8,9,10,8,10,9],'6.82" LTPO OLED 120 Hz','Snapdragon 8 Elite 2','50+50+48 MP','6000 mAh','100 W','Huge silicon-carbon battery, smooth OxygenOS','Camera slightly behind Ultra rivals','Two full days of mixed use on a single charge.'),
+P(16,'Nothing Phone (3)','Nothing','Smartphone',649,'2026-10-14',[10,8,8,8,8,9],'6.7" OLED 120 Hz','Snapdragon 8s Gen 4','50+50 MP','5100 mAh','50 W','Standout Glyph design, clean software, great price','No telephoto lens','Unique notification lights remain genuinely useful.'),
+P(17,'Oppo Find X9 Pro','Oppo','Smartphone',999,'2026-11-05',[9,9,9,10,9,8],'6.78" LTPO AMOLED 120 Hz','Dimensity 9500','50+50+50+50 MP Hasselblad','5910 mAh','80 W','Dual periscope zoom, standout battery life','Limited regional availability','Balanced Hasselblad color tuning for portraits.'),
+P(18,'Vivo X200 Ultra','Vivo','Smartphone',1049,'2026-11-12',[9,9,9,10,9,8],'6.82" LTPO AMOLED 120 Hz','Snapdragon 8 Elite 2','50+50+200 MP ZEISS','6000 mAh','90 W','Best telephoto zoom in class, long endurance','Bulky camera island','Concert and wildlife zoom shots looked remarkably crisp.'),
+P(19,'Realme GT 7 Pro','Realme','Smartphone',599,'2026-10-20',[8,9,9,7,10,9],'6.78" OLED 120 Hz','Snapdragon 8 Elite','50+50+8 MP','6500 mAh','120 W','Unbeatable battery and speed for the money','Basic ultrawide camera','Strong option for gamers and heavy travelers.'),
+P(20,'Motorola Edge 60 Ultra','Motorola','Smartphone',749,'2026-09-29',[9,9,8,8,8,9],'6.7" pOLED 144 Hz','Snapdragon 8s Gen 4','50+50+64 MP','4800 mAh','125 W','Fast 125 W charging, near-stock Android, slim feel','Fewer OS updates than Samsung/Google','Comfortable in one hand with a vibrant curved screen.')],
 posts:[
 {id:1,type:'Breaking news',title:'Nova confirms spring launch event',date:'2026-12-22',body:'Nova says it will show new phones and a watch this spring. Prices and specifications have not been announced. The company hinted at camera improvements.'},
 {id:2,type:'Software update',title:'Orbit OS update improves battery life',date:'2026-12-15',body:'The update is rolling out in stages to Orbit phones. It reduces background activity and adds a battery health screen. Back up your data before installing.'},
 {id:3,type:'How-to guide',title:'Five ways to make your battery last longer',date:'2026-12-01',body:'Lower screen brightness. Turn off unused location access. Use dark mode on OLED screens. Avoid heat while charging. Check which apps drain power in settings.'},
 {id:4,type:'Buying guide',title:'How to choose a phone for your budget',date:'2026-11-20',body:'Decide what you do most: photos, games or everyday tasks. Set a price limit. Compare battery and camera scores. Check how long software updates are promised.'},
 {id:5,type:'Rumor',title:'Nova X6 may bring a brighter display',date:'2026-12-24',body:'Unconfirmed industry chatter suggests the next Nova flagship could use a brighter OLED panel and a refreshed camera system. Nova has not confirmed these details. Treat this report as a rumor.'},
-{id:6,type:'Rumor',title:'Orbit A4 leak points to a bigger battery',date:'2026-12-19',body:'An unverified listing claims the upcoming Orbit A4 could feature a larger battery and a faster refresh-rate display. The specifications and launch timing remain unconfirmed.'}],
+{id:6,type:'Rumor',title:'Orbit A4 leak points to a bigger battery',date:'2026-12-19',body:'An unverified listing claims the upcoming Orbit A4 could feature a larger battery and a faster refresh-rate display. The specifications and launch timing remain unconfirmed.'},
+{id:7,type:'Breaking news',title:'iPhone Duo launches with dual-screen continuity',date:'2026-12-26',body:'Apple’s new iPhone Duo pairs a 7.9-inch inner foldable OLED display with a 6.3-inch cover screen powered by the A19 Pro chip. Early reviews praise its seamless app handoff and durability, though its $1,499 price keeps it in the ultra-premium tier.'},
+{id:8,type:'Software update',title:'Samsung One UI 8.5 rolling out to Galaxy S26 & Z Fold 7',date:'2026-12-25',body:'Samsung has started pushing One UI 8.5 with improved camera HDR processing, smoother animations, and expanded Galaxy AI offline translation. Check Settings > Software update to download.'},
+{id:9,type:'Software update',title:'Xiaomi HyperOS 3 update targets battery & thermal efficiency',date:'2026-12-23',body:'Xiaomi 16 Ultra and 16T Pro owners are receiving HyperOS 3 with better background app freezing and cooler fast-charging profiles.'},
+{id:10,type:'Breaking news',title:'Pixel 10 Pro, OnePlus 14 & Vivo X200 Ultra lead 2026 camera tests',date:'2026-12-21',body:'Our end-of-year camera roundup compares Apple, Samsung, Xiaomi, Google, Oppo, and Vivo flagships. All deliver standout results, with Vivo and Xiaomi edging ahead in zoom and Pixel leading in point-and-shoot consistency.'},
+{id:11,type:'Rumor',title:'Samsung Galaxy S27 Slim & Xiaomi 17 Mix leaks surface',date:'2026-12-26',body:'Unconfirmed supply-chain reports claim Samsung is testing an ultra-thin Galaxy S27 Slim while Xiaomi explores a tri-fold Mix concept for late 2027. Treat these leaks as unconfirmed.'}],
 comments:{}};
-let db=seed;try{db=JSON.parse(localStorage.getItem('mtn'))||seed}catch(e){}
+let db=seed;
+try{
+  const saved=JSON.parse(localStorage.getItem('mtn'));
+  if(saved){
+    // Merge any newly added seed products/posts into existing browser storage
+    const pIds=new Set((saved.products||[]).map(x=>x.id));
+    const aIds=new Set((saved.posts||[]).map(x=>x.id));
+    saved.products=[...(saved.products||[]),...seed.products.filter(x=>!pIds.has(x.id))];
+    saved.posts=[...(saved.posts||[]),...seed.posts.filter(x=>!aIds.has(x.id))];
+    saved.comments=saved.comments||{};
+    db=saved;
+  }
+}catch(e){}
 const save=()=>{try{localStorage.setItem('mtn',JSON.stringify(db))}catch(e){}};
 const live=a=>a.filter(x=>!x.archived);
 const score=p=>{const a=p.s.filter(n=>n);return(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1)};
-const photoFor=p=>p.cat==='Smartphone'?'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=82':p.cat==='Tablet'?'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=82':p.cat==='Smartwatch'?'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=82':p.cat==='Earbuds'?'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=82':'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=82';
-const card=p=>`<article class="card"><div class="pic"><img class="product-photo" src="${photoFor(p)}" alt="${esc(p.name)} product image" loading="lazy"></div><h3><a href="#r-${p.id}">${esc(p.name)}</a></h3><p>${p.cat}, $${p.price} <span class="score">${score(p)}/10</span></p></article>`;
+const productPhotos={
+  1:'https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=85',
+  2:'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85',
+  3:'https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=900&q=85',
+  4:'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85',
+  5:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85',
+  6:'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85',
+  7:'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85',
+  8:'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=900&q=85',
+  9:'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=85',
+  10:'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=900&q=85',
+  11:'https://images.unsplash.com/photo-1678911820864-e2c567c655d7?auto=format&fit=crop&w=900&q=85',
+  12:'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=85',
+  13:'https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&w=900&q=85',
+  14:'https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=900&q=85',
+  15:'https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=85',
+  16:'https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=900&q=85',
+  17:'https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=900&q=85',
+  18:'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=85',
+  19:'https://images.unsplash.com/photo-1533228100845-08145b01de14?auto=format&fit=crop&w=900&q=85',
+  20:'https://images.unsplash.com/photo-1546054454-aa26e2b734c7?auto=format&fit=crop&w=900&q=85'
+};
+const fallbackImg=p=>`https://placehold.co/900x540/18213a/eaf0ff?text=${encodeURIComponent(p.name)}`;
+const photoFor=p=>p.img||productPhotos[p.id]||(p.cat==='Smartphone'?'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85':p.cat==='Tablet'?'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85':p.cat==='Smartwatch'?'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85':p.cat==='Earbuds'?'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85':'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85');
+const card=p=>`<article class="card"><div class="pic"><img class="product-photo" src="${photoFor(p)}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImg(p)}'"></div><h3><a href="#r-${p.id}">${esc(p.name)}</a></h3><p>${p.cat}, $${p.price} <span class="score">${score(p)}/10</span></p></article>`;
 const news=p=>`<article class="card"><small>${p.type}, ${p.date}</small><h3><a href="#p-${p.id}">${esc(p.title)}</a></h3><p>${esc(p.body.split('. ')[0])}.</p></article>`;
 const opts=(a,l)=>`<option value="">${l}</option>`+[...new Set(a)].map(x=>`<option>${esc(x)}</option>`).join('');
 const byDate=a=>live(a).sort((x,y)=>y.date.localeCompare(x.date));
@@ -516,7 +572,7 @@ function liveView(){
 
 function view(){
 const [v,id]=(location.hash.slice(1)||'home').split('-'),all=byDate(db.products),posts=byDate(db.posts);let h='';
-if(v==='r'){const p=all.find(x=>x.id==id);h=p?`<h1>${esc(p.name)} review</h1><p><span class="score">Verdict ${score(p)}/10</span> $${p.price}</p><div class="pic card"><i class="${p.cat}"></i></div><h2>Testing notes</h2><p>${esc(p.note)}</p><div class="grid"><div class="card"><h3>Pros</h3>${esc(p.pros)}</div><div class="card"><h3>Cons</h3>${esc(p.cons)}</div><div class="card">${K.map((k,i)=>p.s[i]?`${k} ${p.s[i]}/10<meter max="10" value="${p.s[i]}"></meter>`:'').join('')}</div></div><h2>Specifications</h2>${table([p])}${share}${comments('r'+p.id)}`:'<h1>Review not found</h1>'}
+if(v==='r'){const p=all.find(x=>x.id==id);h=p?`<h1>${esc(p.name)} review</h1><p><span class="score">Verdict ${score(p)}/10</span> $${p.price}</p><div class="card" style="padding:0;overflow:hidden;margin-bottom:14px"><img src="${photoFor(p)}" alt="${esc(p.name)}" style="width:100%;max-height:420px;object-fit:cover;display:block" onerror="this.onerror=null;this.src='${fallbackImg(p)}'"></div><h2>Testing notes</h2><p>${esc(p.note)}</p><div class="grid"><div class="card"><h3>Pros</h3>${esc(p.pros)}</div><div class="card"><h3>Cons</h3>${esc(p.cons)}</div><div class="card">${K.map((k,i)=>p.s[i]?`${k} ${p.s[i]}/10<meter max="10" value="${p.s[i]}"></meter>`:'').join('')}</div></div><h2>Specifications</h2>${table([p])}${share}${comments('r'+p.id)}`:'<h1>Review not found</h1>'}
 else if(v==='p'){const p=posts.find(x=>x.id==id);h=p?`<small>${p.type}, ${p.date}</small><h1>${esc(p.title)}</h1><p>${esc(p.body)}</p>${share}${comments('p'+p.id)}`:'<h1>Article not found</h1>'}
 else if(v==='news')h=`<h1>News and guides</h1><p><a href="#rumors">Go to Rumor Mill →</a></p><div class="row"><input id="ps" placeholder="Search articles"><select id="pt" aria-label="Category">${opts(posts.map(p=>p.type),'All categories')}</select></div><div id="list" class="grid"></div>`;
 else if(v==='reviews')h=`<h1>Gadget reviews</h1><div class="row"><input id="s" placeholder="Search devices"><select id="b" aria-label="Brand">${opts(all.map(p=>p.brand),'All brands')}</select><select id="c" aria-label="Category">${opts(all.map(p=>p.cat),'All categories')}</select><input id="m" type="number" min="0" placeholder="Max price $"><label>Published since <input id="d" type="date"></label></div><div id="list" class="grid"></div>`;
